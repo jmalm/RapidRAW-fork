@@ -841,7 +841,13 @@
         "eraser": "지우개",
         "feather": "브러시 페더",
         "flow": "플로우",
-        "size": "브러시 크기"
+        "flowTooltip": "획을 그을 때마다 마스크를 점차 쌓습니다",
+        "mode": "모드",
+        "normal": "일반",
+        "normalTooltip": "마스크를 최대 강도로 칠합니다",
+        "size": "브러시 크기",
+        "smart": "스마트",
+        "smartTooltip": "칠한 영역과 비슷한 부분만 선택합니다"
       },
       "comingSoon": "출시 예정",
       "depthRange": {
@@ -860,7 +866,8 @@
         "grow": "확장",
         "tolerance": "허용 오차",
         "roundness": "둥글기",
-        "points": "패스"
+        "points": "패스",
+        "flow": "플로우"
       },
       "patches": {
         "copyName": "{{name}} 복사본",
@@ -1953,7 +1960,7 @@
       "linear": "선형",
       "liquify": "픽셀 유동화",
       "luminance": "휘도",
-      "matchBrush": "매치 브러시",
+      "matchBrush": "스마트 브러시",
       "others": "기타",
       "quickErase": "빠른 지우기",
       "quickEraser": "빠른 지우개",
@@ -2213,6 +2220,42 @@
     },
     "renameAlbum": {
       "placeholder": "새 앨범 이름 입력..."
+    },
+    "fileDropTransfer": {
+      "action": "작업",
+      "altDropHint": "드롭할 때 Alt 키를 누르면 이 설정을 바로 엽니다.",
+      "cancel": "취소",
+      "conflictAction": "파일이 이미 있는 경우",
+      "conflictGroup_other": "{{count}}개 파일을 {{subdirectory}} 하위 폴더에서 {{action}}",
+      "conflictSummary_other": "총 {{count}}개 파일을 {{action}}",
+      "configure": "설정...",
+      "confirm": "시작",
+      "copy": "복사",
+      "copyPast": "복사",
+      "enterPattern": "미리 보려면 하위 폴더 패턴을 입력하세요.",
+      "ignore": "무시",
+      "ignorePast": "무시",
+      "invalidSubdirectory": "템플릿은 빈 항목, '.' 또는 '..' 없이 상대 하위 폴더로 해석되어야 합니다.",
+      "move": "이동",
+      "movePast": "이동",
+      "preview": "예상 결과",
+      "previewFailed": "하위 폴더 수를 계산하지 못했습니다: {{error}}",
+      "previewGroup_other": "{{count}}개 파일을 {{subdirectory}} 하위 폴더로 {{action}}",
+      "previewLoading": "드롭한 파일 분석 중...",
+      "quickCopyFolders_other": "{{count}}개 하위 폴더로 복사",
+      "quickCopyHere_other": "{{count}}개 파일을 여기로 복사",
+      "quickCopyPending": "하위 폴더로 복사",
+      "quickMoveFolders_other": "{{count}}개 하위 폴더로 이동",
+      "quickMoveHere_other": "{{count}}개 파일을 여기로 이동",
+      "quickMovePending": "하위 폴더로 이동",
+      "recentTemplates": "최근 값",
+      "replace": "바꾸기",
+      "replacePast": "바꾸기",
+      "subdirectory": "하위 폴더 패턴",
+      "subfolders_other": "하위 폴더:",
+      "title": "드롭한 파일 이동 또는 복사",
+      "transferFailed": "드롭한 파일 {{action}} 작업에 실패했습니다: {{error}}",
+      "transferring": "작업 중..."
     },
     "renameFile": {
       "cancel": "취소",

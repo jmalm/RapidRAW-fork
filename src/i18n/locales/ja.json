@@ -841,7 +841,13 @@
         "eraser": "消しゴム",
         "feather": "ブラシのぼかし",
         "flow": "流量",
-        "size": "ブラシサイズ"
+        "flowTooltip": "ストロークごとにマスクを徐々に重ねます",
+        "mode": "モード",
+        "normal": "通常",
+        "normalTooltip": "マスクを最大の強さで描画します",
+        "size": "ブラシサイズ",
+        "smart": "スマート",
+        "smartTooltip": "なぞった部分に似た領域だけを選択します"
       },
       "comingSoon": "近日公開",
       "depthRange": {
@@ -860,7 +866,8 @@
         "grow": "拡張",
         "tolerance": "Tolerance",
         "roundness": "丸み",
-        "points": "パス"
+        "points": "パス",
+        "flow": "流量"
       },
       "patches": {
         "copyName": "{{name}} のコピー",
@@ -1953,7 +1960,7 @@
       "linear": "線形",
       "liquify": "ゆがみ",
       "luminance": "ルミナンス",
-      "matchBrush": "マッチブラシ",
+      "matchBrush": "スマートブラシ",
       "others": "その他",
       "quickErase": "クイック消去",
       "quickEraser": "クイック消しゴム",
@@ -2213,6 +2220,42 @@
     },
     "renameAlbum": {
       "placeholder": "新しいアルバム名を入力..."
+    },
+    "fileDropTransfer": {
+      "action": "操作",
+      "altDropHint": "ドロップ時にAltキーを押すと、これらの設定を直接開きます。",
+      "cancel": "キャンセル",
+      "conflictAction": "ファイルがすでに存在する場合",
+      "conflictGroup_other": "{{count}} 個のファイルをサブフォルダー {{subdirectory}} で{{action}}",
+      "conflictSummary_other": "合計 {{count}} 個のファイルを{{action}}",
+      "configure": "設定...",
+      "confirm": "開始",
+      "copy": "コピー",
+      "copyPast": "コピー",
+      "enterPattern": "プレビューするサブフォルダーのパターンを入力してください。",
+      "ignore": "無視",
+      "ignorePast": "無視",
+      "invalidSubdirectory": "テンプレートは空の要素や '.'、'..' を含まない相対サブフォルダーに解決される必要があります。",
+      "move": "移動",
+      "movePast": "移動",
+      "preview": "実行内容",
+      "previewFailed": "サブフォルダーを数えられませんでした: {{error}}",
+      "previewGroup_other": "{{count}} 個のファイルをサブフォルダー {{subdirectory}} に{{action}}",
+      "previewLoading": "ドロップしたファイルを解析中...",
+      "quickCopyFolders_other": "{{count}} 個のサブフォルダーにコピー",
+      "quickCopyHere_other": "{{count}} 個のファイルをここにコピー",
+      "quickCopyPending": "サブフォルダーにコピー",
+      "quickMoveFolders_other": "{{count}} 個のサブフォルダーに移動",
+      "quickMoveHere_other": "{{count}} 個のファイルをここに移動",
+      "quickMovePending": "サブフォルダーに移動",
+      "recentTemplates": "最近使用した値",
+      "replace": "置換",
+      "replacePast": "置換",
+      "subdirectory": "サブフォルダーのパターン",
+      "subfolders_other": "サブフォルダー:",
+      "title": "ドロップしたファイルを移動またはコピー",
+      "transferFailed": "ドロップしたファイルの{{action}}に失敗しました: {{error}}",
+      "transferring": "処理中..."
     },
     "renameFile": {
       "cancel": "キャンセル",
